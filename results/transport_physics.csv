@@ -1,0 +1,40 @@
+quantity,value,low,high,n
+"Sn median, leftmost element in group 1-2",-132.69333333333333,,,96.0
+"Sn median, leftmost element in group 3-10",-188.39666666666668,,,217.0
+"Sn median, leftmost element in group >=11",-125.66666666666669,,,245.0
+"Sn group 1-2 minus >=11, adjusted for gap and anion",-13.535596423795129,-33.11237417897767,5.776480917104323,
+"Sn group 3-10 minus >=11, adjusted for gap and anion",-68.39076087443199,-85.38000506314715,-52.190064120642596,
+Sn Spearman |S| vs in-plane mass,0.5351568020991523,,,440.0
+"Sn median mass, group 1-2",0.98,,,
+"Sn median mass, group 3-10",1.21,,,
+"Sn median mass, group >=11",0.76687531660902,,,
+"Sn group 3-10 effect, rows with a mass",-69.7388678659861,,,
+"Sn group 3-10 effect, ln(mass) added",-51.74373615071963,,,
+"Sp median, leftmost element in group 1-2",238.665,,,96.0
+"Sp median, leftmost element in group 3-10",245.88,,,217.0
+"Sp median, leftmost element in group >=11",249.85,,,245.0
+"Sp group 1-2 minus >=11, adjusted for gap and anion",-8.820028135693887,-26.910030026380696,9.210623421504355,
+"Sp group 3-10 minus >=11, adjusted for gap and anion",-13.239257484265357,-28.626831449644037,1.2655362958634135,
+Sp Spearman |S| vs in-plane mass,0.5220765114364888,,,432.0
+"Sp median mass, group 1-2",2.07,,,
+"Sp median mass, group 3-10",1.9949999999999999,,,
+"Sp median mass, group >=11",1.684280261714184,,,
+"Sp group 3-10 effect, rows with a mass",-7.238974974107618,,,
+"Sp group 3-10 effect, ln(mass) added",-12.269714213082514,,,
+"Sp median, 0 <= Eg/kT < 5",70.015,,,12.0
+"Sp median, 5 <= Eg/kT < 10",211.62166666666667,,,26.0
+"Sp median, 10 <= Eg/kT < 20",236.485,,,94.0
+"Sp median, 20 <= Eg/kT < 40",234.9433333333333,,,237.0
+"Sp median, 40 <= Eg/kT < inf",271.28333333333336,,,189.0
+"bulk: Sn median, group 1-2",-210.12,,,4988.0
+"bulk: Sn median, group 3-10",-275.40666666666664,,,1994.0
+"bulk: Sn median, group >=11",-180.21500000000003,,,1508.0
+bulk: Spearman gap vs Sp,0.5440084195542407,,,8493.0
+pairs: median |Sn| monolayer,149.30166666666668,,,504.0
+pairs: median |Sn| bulk,222.31166666666667,,,
+"pairs: |Sn| difference, intercept",6.826052769196259,-34.372992504211794,54.47483863241799,
+"pairs: |Sn| difference, slope vs ln(V_cell/V_bulk)",-53.28872188183037,-86.79876016164121,-23.977731261905067,
+pairs: median |Sp| monolayer,246.63666666666666,,,504.0
+pairs: median |Sp| bulk,329.8666666666667,,,
+"pairs: |Sp| difference, intercept",17.941537532505073,-31.39146870188438,67.17259612255121,
+"pairs: |Sp| difference, slope vs ln(V_cell/V_bulk)",-68.91416406634028,-103.89392108267793,-34.64488978424439,

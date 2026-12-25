@@ -1,0 +1,5 @@
+target,comparison,delta_R2,low,high
+Sn,"(+ bulk, shared formulas removed) minus (2D only)",0.01871029630925669,-0.023223528333608752,0.0701694286113949
+Sn,"(+ bulk, shared formulas kept) minus (+ bulk, shared formulas removed)",0.0730600242404944,0.027815910609227095,0.12063003232245585
+Sp,"(+ bulk, shared formulas removed) minus (2D only)",0.015942076614223866,-0.009890297607261752,0.039597154553222214
+Sp,"(+ bulk, shared formulas kept) minus (+ bulk, shared formulas removed)",0.06668974118201842,0.024289746681519876,0.10936192156276443

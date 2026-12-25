@@ -1,0 +1,5 @@
+target,test,n,R2,SD
+Sn,conductivity-weighted target,558,0.28239382983135325,0.010360282705000138
+Sn,"conductivity-weighted target, six materials restored",564,0.2786417747552197,0.030181504209744667
+Sp,conductivity-weighted target,558,0.2827106228962462,0.030064348162567797
+Sp,"conductivity-weighted target, six materials restored",564,0.270807156204249,0.006304593064218494

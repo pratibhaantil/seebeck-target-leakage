@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper."
+title: "Code for: Target leakage in machine-learned Seebeck coefficients of two-dimensional semiconductors"
+type: software
+license: MIT
+authors:
+  - family-names: Antil
+    given-names: Pratibha
+  - family-names: Chakraborty
+    given-names: Nabaparna
+  - family-names: Sharma
+    given-names: Bhumika
+  - family-names: Juglan
+    given-names: K. C.

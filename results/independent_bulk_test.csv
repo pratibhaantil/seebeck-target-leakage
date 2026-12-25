@@ -1,0 +1,21 @@
+target,test,n,R2,SD,set
+Sn,formula sqrt(PF/sigma),8493,0.9625263906507872,,all
+Sn,formula sqrt(PF/sigma),473,0.9163160951364108,,layered
+Sn,formula sqrt(kappa_0/(sigma T) - L0),8493,0.8590767821335542,,all
+Sn,formula sqrt(kappa_0/(sigma T) - L0),473,0.7814426835575277,,layered
+Sn,"RF: sigma, kappa_0, PF",8493,0.9481373582420001,,all
+Sn,"RF: sigma, kappa_0, PF",473,0.862330379125045,,layered
+Sn,"Ridge, log: sigma, kappa_0, PF",8493,0.923475885687392,,all
+Sn,"Ridge, log: sigma, kappa_0, PF",473,0.8594300842356852,,layered
+Sn,"RF: composition, structure, gap",8493,0.5915605686924451,,all
+Sn,"RF: composition, structure, gap",473,0.42234082628423,,layered
+Sp,formula sqrt(PF/sigma),8493,0.9394939958369537,,all
+Sp,formula sqrt(PF/sigma),473,0.8528074065068949,,layered
+Sp,formula sqrt(kappa_0/(sigma T) - L0),8493,0.752378153401895,,all
+Sp,formula sqrt(kappa_0/(sigma T) - L0),473,0.6612741297083432,,layered
+Sp,"RF: sigma, kappa_0, PF",8493,0.9272269142054015,,all
+Sp,"RF: sigma, kappa_0, PF",473,0.8359689493506091,,layered
+Sp,"Ridge, log: sigma, kappa_0, PF",8493,0.8798753025044024,,all
+Sp,"Ridge, log: sigma, kappa_0, PF",473,0.8050582092239449,,layered
+Sp,"RF: composition, structure, gap",8493,0.6494098589256021,,all
+Sp,"RF: composition, structure, gap",473,0.5682685236785988,,layered

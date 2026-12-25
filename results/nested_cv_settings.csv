@@ -1,0 +1,301 @@
+target,inputs,model,repeat,alpha,C,gamma,epsilon,max_features,min_samples_leaf,max_depth,learning_rate,min_child_weight,reg_lambda
+Sn,composition + structure,Ridge,0,300.0,,,,,,,,,
+Sn,composition + structure,Ridge,0,300.0,,,,,,,,,
+Sn,composition + structure,Ridge,0,300.0,,,,,,,,,
+Sn,composition + structure,Ridge,0,300.0,,,,,,,,,
+Sn,composition + structure,Ridge,0,300.0,,,,,,,,,
+Sn,composition + structure,Ridge,1,300.0,,,,,,,,,
+Sn,composition + structure,Ridge,1,300.0,,,,,,,,,
+Sn,composition + structure,Ridge,1,1000.0,,,,,,,,,
+Sn,composition + structure,Ridge,1,300.0,,,,,,,,,
+Sn,composition + structure,Ridge,1,300.0,,,,,,,,,
+Sn,composition + structure,Ridge,2,300.0,,,,,,,,,
+Sn,composition + structure,Ridge,2,300.0,,,,,,,,,
+Sn,composition + structure,Ridge,2,300.0,,,,,,,,,
+Sn,composition + structure,Ridge,2,300.0,,,,,,,,,
+Sn,composition + structure,Ridge,2,1000.0,,,,,,,,,
+Sp,composition + structure,Ridge,0,1000.0,,,,,,,,,
+Sp,composition + structure,Ridge,0,1000.0,,,,,,,,,
+Sp,composition + structure,Ridge,0,1000.0,,,,,,,,,
+Sp,composition + structure,Ridge,0,300.0,,,,,,,,,
+Sp,composition + structure,Ridge,0,300.0,,,,,,,,,
+Sp,composition + structure,Ridge,1,1000.0,,,,,,,,,
+Sp,composition + structure,Ridge,1,1000.0,,,,,,,,,
+Sp,composition + structure,Ridge,1,300.0,,,,,,,,,
+Sp,composition + structure,Ridge,1,1000.0,,,,,,,,,
+Sp,composition + structure,Ridge,1,1000.0,,,,,,,,,
+Sp,composition + structure,Ridge,2,300.0,,,,,,,,,
+Sp,composition + structure,Ridge,2,1000.0,,,,,,,,,
+Sp,composition + structure,Ridge,2,1000.0,,,,,,,,,
+Sp,composition + structure,Ridge,2,1000.0,,,,,,,,,
+Sp,composition + structure,Ridge,2,1000.0,,,,,,,,,
+Sn,composition + structure + gap,Ridge,0,300.0,,,,,,,,,
+Sn,composition + structure + gap,Ridge,0,300.0,,,,,,,,,
+Sn,composition + structure + gap,Ridge,0,300.0,,,,,,,,,
+Sn,composition + structure + gap,Ridge,0,300.0,,,,,,,,,
+Sn,composition + structure + gap,Ridge,0,300.0,,,,,,,,,
+Sn,composition + structure + gap,Ridge,1,300.0,,,,,,,,,
+Sn,composition + structure + gap,Ridge,1,300.0,,,,,,,,,
+Sn,composition + structure + gap,Ridge,1,300.0,,,,,,,,,
+Sn,composition + structure + gap,Ridge,1,300.0,,,,,,,,,
+Sn,composition + structure + gap,Ridge,1,300.0,,,,,,,,,
+Sn,composition + structure + gap,Ridge,2,300.0,,,,,,,,,
+Sn,composition + structure + gap,Ridge,2,300.0,,,,,,,,,
+Sn,composition + structure + gap,Ridge,2,300.0,,,,,,,,,
+Sn,composition + structure + gap,Ridge,2,300.0,,,,,,,,,
+Sn,composition + structure + gap,Ridge,2,1000.0,,,,,,,,,
+Sp,composition + structure + gap,Ridge,0,1000.0,,,,,,,,,
+Sp,composition + structure + gap,Ridge,0,1000.0,,,,,,,,,
+Sp,composition + structure + gap,Ridge,0,1000.0,,,,,,,,,
+Sp,composition + structure + gap,Ridge,0,300.0,,,,,,,,,
+Sp,composition + structure + gap,Ridge,0,300.0,,,,,,,,,
+Sp,composition + structure + gap,Ridge,1,300.0,,,,,,,,,
+Sp,composition + structure + gap,Ridge,1,1000.0,,,,,,,,,
+Sp,composition + structure + gap,Ridge,1,300.0,,,,,,,,,
+Sp,composition + structure + gap,Ridge,1,300.0,,,,,,,,,
+Sp,composition + structure + gap,Ridge,1,1000.0,,,,,,,,,
+Sp,composition + structure + gap,Ridge,2,300.0,,,,,,,,,
+Sp,composition + structure + gap,Ridge,2,300.0,,,,,,,,,
+Sp,composition + structure + gap,Ridge,2,1000.0,,,,,,,,,
+Sp,composition + structure + gap,Ridge,2,1000.0,,,,,,,,,
+Sp,composition + structure + gap,Ridge,2,1000.0,,,,,,,,,
+Sn,composition + structure,SVR,0,,100.0,0.003,5.0,,,,,,
+Sn,composition + structure,SVR,0,,100.0,0.001,5.0,,,,,,
+Sn,composition + structure,SVR,0,,100.0,0.01,5.0,,,,,,
+Sn,composition + structure,SVR,0,,300.0,0.001,5.0,,,,,,
+Sn,composition + structure,SVR,0,,100.0,0.001,5.0,,,,,,
+Sn,composition + structure,SVR,1,,100.0,0.001,5.0,,,,,,
+Sn,composition + structure,SVR,1,,100.0,0.001,5.0,,,,,,
+Sn,composition + structure,SVR,1,,100.0,0.01,5.0,,,,,,
+Sn,composition + structure,SVR,1,,100.0,0.01,5.0,,,,,,
+Sn,composition + structure,SVR,1,,300.0,0.003,5.0,,,,,,
+Sn,composition + structure,SVR,2,,300.0,0.001,5.0,,,,,,
+Sn,composition + structure,SVR,2,,100.0,0.001,5.0,,,,,,
+Sn,composition + structure,SVR,2,,30.0,0.003,5.0,,,,,,
+Sn,composition + structure,SVR,2,,100.0,0.003,5.0,,,,,,
+Sn,composition + structure,SVR,2,,30.0,0.003,5.0,,,,,,
+Sp,composition + structure,SVR,0,,30.0,0.001,5.0,,,,,,
+Sp,composition + structure,SVR,0,,30.0,0.001,5.0,,,,,,
+Sp,composition + structure,SVR,0,,30.0,0.001,5.0,,,,,,
+Sp,composition + structure,SVR,0,,100.0,0.001,5.0,,,,,,
+Sp,composition + structure,SVR,0,,100.0,0.001,5.0,,,,,,
+Sp,composition + structure,SVR,1,,100.0,0.001,5.0,,,,,,
+Sp,composition + structure,SVR,1,,30.0,0.001,5.0,,,,,,
+Sp,composition + structure,SVR,1,,100.0,0.001,5.0,,,,,,
+Sp,composition + structure,SVR,1,,30.0,0.001,5.0,,,,,,
+Sp,composition + structure,SVR,1,,30.0,0.001,5.0,,,,,,
+Sp,composition + structure,SVR,2,,100.0,0.001,5.0,,,,,,
+Sp,composition + structure,SVR,2,,30.0,0.003,5.0,,,,,,
+Sp,composition + structure,SVR,2,,30.0,0.003,5.0,,,,,,
+Sp,composition + structure,SVR,2,,100.0,0.001,5.0,,,,,,
+Sp,composition + structure,SVR,2,,100.0,0.001,5.0,,,,,,
+Sn,composition + structure + gap,SVR,0,,100.0,0.003,5.0,,,,,,
+Sn,composition + structure + gap,SVR,0,,300.0,0.003,5.0,,,,,,
+Sn,composition + structure + gap,SVR,0,,300.0,0.003,5.0,,,,,,
+Sn,composition + structure + gap,SVR,0,,300.0,0.001,5.0,,,,,,
+Sn,composition + structure + gap,SVR,0,,100.0,0.003,5.0,,,,,,
+Sn,composition + structure + gap,SVR,1,,100.0,0.001,5.0,,,,,,
+Sn,composition + structure + gap,SVR,1,,30.0,0.01,5.0,,,,,,
+Sn,composition + structure + gap,SVR,1,,100.0,0.01,5.0,,,,,,
+Sn,composition + structure + gap,SVR,1,,300.0,0.01,5.0,,,,,,
+Sn,composition + structure + gap,SVR,1,,300.0,0.01,5.0,,,,,,
+Sn,composition + structure + gap,SVR,2,,300.0,0.001,5.0,,,,,,
+Sn,composition + structure + gap,SVR,2,,100.0,0.003,5.0,,,,,,
+Sn,composition + structure + gap,SVR,2,,100.0,0.003,5.0,,,,,,
+Sn,composition + structure + gap,SVR,2,,100.0,0.003,5.0,,,,,,
+Sn,composition + structure + gap,SVR,2,,30.0,0.003,5.0,,,,,,
+Sp,composition + structure + gap,SVR,0,,100.0,0.001,5.0,,,,,,
+Sp,composition + structure + gap,SVR,0,,30.0,0.003,5.0,,,,,,
+Sp,composition + structure + gap,SVR,0,,100.0,0.001,5.0,,,,,,
+Sp,composition + structure + gap,SVR,0,,100.0,0.001,5.0,,,,,,
+Sp,composition + structure + gap,SVR,0,,100.0,0.001,5.0,,,,,,
+Sp,composition + structure + gap,SVR,1,,100.0,0.001,5.0,,,,,,
+Sp,composition + structure + gap,SVR,1,,30.0,0.001,5.0,,,,,,
+Sp,composition + structure + gap,SVR,1,,100.0,0.001,5.0,,,,,,
+Sp,composition + structure + gap,SVR,1,,100.0,0.001,5.0,,,,,,
+Sp,composition + structure + gap,SVR,1,,30.0,0.001,5.0,,,,,,
+Sp,composition + structure + gap,SVR,2,,100.0,0.001,5.0,,,,,,
+Sp,composition + structure + gap,SVR,2,,100.0,0.001,5.0,,,,,,
+Sp,composition + structure + gap,SVR,2,,30.0,0.003,5.0,,,,,,
+Sp,composition + structure + gap,SVR,2,,100.0,0.001,5.0,,,,,,
+Sp,composition + structure + gap,SVR,2,,100.0,0.001,5.0,,,,,,
+Sn,composition + structure,Random forest,0,,,,,0.5,1.0,,,,
+Sn,composition + structure,Random forest,0,,,,,0.5,3.0,,,,
+Sn,composition + structure,Random forest,0,,,,,0.5,1.0,,,,
+Sn,composition + structure,Random forest,0,,,,,0.5,1.0,,,,
+Sn,composition + structure,Random forest,0,,,,,0.5,3.0,,,,
+Sn,composition + structure,Random forest,1,,,,,0.2,3.0,,,,
+Sn,composition + structure,Random forest,1,,,,,0.5,6.0,,,,
+Sn,composition + structure,Random forest,1,,,,,0.5,1.0,,,,
+Sn,composition + structure,Random forest,1,,,,,0.5,1.0,,,,
+Sn,composition + structure,Random forest,1,,,,,0.5,1.0,,,,
+Sn,composition + structure,Random forest,2,,,,,0.5,1.0,,,,
+Sn,composition + structure,Random forest,2,,,,,0.5,1.0,,,,
+Sn,composition + structure,Random forest,2,,,,,0.5,3.0,,,,
+Sn,composition + structure,Random forest,2,,,,,0.5,1.0,,,,
+Sn,composition + structure,Random forest,2,,,,,0.5,1.0,,,,
+Sp,composition + structure,Random forest,0,,,,,0.2,6.0,,,,
+Sp,composition + structure,Random forest,0,,,,,0.2,6.0,,,,
+Sp,composition + structure,Random forest,0,,,,,0.2,1.0,,,,
+Sp,composition + structure,Random forest,0,,,,,0.2,1.0,,,,
+Sp,composition + structure,Random forest,0,,,,,0.2,3.0,,,,
+Sp,composition + structure,Random forest,1,,,,,0.5,1.0,,,,
+Sp,composition + structure,Random forest,1,,,,,0.2,1.0,,,,
+Sp,composition + structure,Random forest,1,,,,,0.2,1.0,,,,
+Sp,composition + structure,Random forest,1,,,,,0.5,1.0,,,,
+Sp,composition + structure,Random forest,1,,,,,0.5,1.0,,,,
+Sp,composition + structure,Random forest,2,,,,,0.2,1.0,,,,
+Sp,composition + structure,Random forest,2,,,,,0.5,1.0,,,,
+Sp,composition + structure,Random forest,2,,,,,0.2,1.0,,,,
+Sp,composition + structure,Random forest,2,,,,,0.5,1.0,,,,
+Sp,composition + structure,Random forest,2,,,,,0.5,1.0,,,,
+Sn,composition + structure + gap,Random forest,0,,,,,0.5,1.0,,,,
+Sn,composition + structure + gap,Random forest,0,,,,,0.2,1.0,,,,
+Sn,composition + structure + gap,Random forest,0,,,,,0.5,1.0,,,,
+Sn,composition + structure + gap,Random forest,0,,,,,0.5,1.0,,,,
+Sn,composition + structure + gap,Random forest,0,,,,,0.5,6.0,,,,
+Sn,composition + structure + gap,Random forest,1,,,,,0.2,3.0,,,,
+Sn,composition + structure + gap,Random forest,1,,,,,0.2,1.0,,,,
+Sn,composition + structure + gap,Random forest,1,,,,,0.5,1.0,,,,
+Sn,composition + structure + gap,Random forest,1,,,,,0.5,1.0,,,,
+Sn,composition + structure + gap,Random forest,1,,,,,0.5,1.0,,,,
+Sn,composition + structure + gap,Random forest,2,,,,,0.5,1.0,,,,
+Sn,composition + structure + gap,Random forest,2,,,,,0.2,1.0,,,,
+Sn,composition + structure + gap,Random forest,2,,,,,0.2,1.0,,,,
+Sn,composition + structure + gap,Random forest,2,,,,,0.5,1.0,,,,
+Sn,composition + structure + gap,Random forest,2,,,,,0.5,1.0,,,,
+Sp,composition + structure + gap,Random forest,0,,,,,0.5,3.0,,,,
+Sp,composition + structure + gap,Random forest,0,,,,,0.5,1.0,,,,
+Sp,composition + structure + gap,Random forest,0,,,,,0.5,1.0,,,,
+Sp,composition + structure + gap,Random forest,0,,,,,0.5,3.0,,,,
+Sp,composition + structure + gap,Random forest,0,,,,,0.5,1.0,,,,
+Sp,composition + structure + gap,Random forest,1,,,,,0.5,1.0,,,,
+Sp,composition + structure + gap,Random forest,1,,,,,0.5,3.0,,,,
+Sp,composition + structure + gap,Random forest,1,,,,,0.2,1.0,,,,
+Sp,composition + structure + gap,Random forest,1,,,,,0.2,1.0,,,,
+Sp,composition + structure + gap,Random forest,1,,,,,0.5,1.0,,,,
+Sp,composition + structure + gap,Random forest,2,,,,,0.2,1.0,,,,
+Sp,composition + structure + gap,Random forest,2,,,,,0.5,1.0,,,,
+Sp,composition + structure + gap,Random forest,2,,,,,0.5,1.0,,,,
+Sp,composition + structure + gap,Random forest,2,,,,,0.5,1.0,,,,
+Sp,composition + structure + gap,Random forest,2,,,,,0.5,1.0,,,,
+Sn,band gap only,Random forest,0,,,,,0.2,6.0,,,,
+Sn,band gap only,Random forest,0,,,,,0.2,6.0,,,,
+Sn,band gap only,Random forest,0,,,,,0.2,6.0,,,,
+Sn,band gap only,Random forest,0,,,,,0.2,6.0,,,,
+Sn,band gap only,Random forest,0,,,,,0.2,6.0,,,,
+Sn,band gap only,Random forest,1,,,,,0.2,6.0,,,,
+Sn,band gap only,Random forest,1,,,,,0.2,6.0,,,,
+Sn,band gap only,Random forest,1,,,,,0.2,6.0,,,,
+Sn,band gap only,Random forest,1,,,,,0.2,6.0,,,,
+Sn,band gap only,Random forest,1,,,,,0.5,6.0,,,,
+Sn,band gap only,Random forest,2,,,,,0.2,6.0,,,,
+Sn,band gap only,Random forest,2,,,,,0.2,6.0,,,,
+Sn,band gap only,Random forest,2,,,,,0.2,6.0,,,,
+Sn,band gap only,Random forest,2,,,,,0.2,6.0,,,,
+Sn,band gap only,Random forest,2,,,,,0.5,6.0,,,,
+Sp,band gap only,Random forest,0,,,,,0.2,6.0,,,,
+Sp,band gap only,Random forest,0,,,,,0.2,6.0,,,,
+Sp,band gap only,Random forest,0,,,,,0.2,6.0,,,,
+Sp,band gap only,Random forest,0,,,,,0.2,6.0,,,,
+Sp,band gap only,Random forest,0,,,,,0.2,6.0,,,,
+Sp,band gap only,Random forest,1,,,,,0.2,6.0,,,,
+Sp,band gap only,Random forest,1,,,,,0.2,6.0,,,,
+Sp,band gap only,Random forest,1,,,,,0.5,6.0,,,,
+Sp,band gap only,Random forest,1,,,,,0.2,6.0,,,,
+Sp,band gap only,Random forest,1,,,,,0.2,6.0,,,,
+Sp,band gap only,Random forest,2,,,,,0.2,6.0,,,,
+Sp,band gap only,Random forest,2,,,,,0.2,6.0,,,,
+Sp,band gap only,Random forest,2,,,,,0.2,6.0,,,,
+Sp,band gap only,Random forest,2,,,,,0.2,6.0,,,,
+Sp,band gap only,Random forest,2,,,,,0.2,6.0,,,,
+Sn,"leaky (sigma, kappa_0, PF)",Random forest,0,,,,,0.5,3.0,,,,
+Sn,"leaky (sigma, kappa_0, PF)",Random forest,0,,,,,0.5,3.0,,,,
+Sn,"leaky (sigma, kappa_0, PF)",Random forest,0,,,,,0.5,1.0,,,,
+Sn,"leaky (sigma, kappa_0, PF)",Random forest,0,,,,,0.5,3.0,,,,
+Sn,"leaky (sigma, kappa_0, PF)",Random forest,0,,,,,0.5,3.0,,,,
+Sn,"leaky (sigma, kappa_0, PF)",Random forest,1,,,,,0.5,3.0,,,,
+Sn,"leaky (sigma, kappa_0, PF)",Random forest,1,,,,,0.5,3.0,,,,
+Sn,"leaky (sigma, kappa_0, PF)",Random forest,1,,,,,0.5,1.0,,,,
+Sn,"leaky (sigma, kappa_0, PF)",Random forest,1,,,,,0.5,3.0,,,,
+Sn,"leaky (sigma, kappa_0, PF)",Random forest,1,,,,,0.5,1.0,,,,
+Sn,"leaky (sigma, kappa_0, PF)",Random forest,2,,,,,0.5,3.0,,,,
+Sn,"leaky (sigma, kappa_0, PF)",Random forest,2,,,,,0.5,3.0,,,,
+Sn,"leaky (sigma, kappa_0, PF)",Random forest,2,,,,,0.5,1.0,,,,
+Sn,"leaky (sigma, kappa_0, PF)",Random forest,2,,,,,0.5,3.0,,,,
+Sn,"leaky (sigma, kappa_0, PF)",Random forest,2,,,,,0.5,3.0,,,,
+Sp,"leaky (sigma, kappa_0, PF)",Random forest,0,,,,,0.5,1.0,,,,
+Sp,"leaky (sigma, kappa_0, PF)",Random forest,0,,,,,0.5,1.0,,,,
+Sp,"leaky (sigma, kappa_0, PF)",Random forest,0,,,,,0.5,1.0,,,,
+Sp,"leaky (sigma, kappa_0, PF)",Random forest,0,,,,,0.5,1.0,,,,
+Sp,"leaky (sigma, kappa_0, PF)",Random forest,0,,,,,0.5,1.0,,,,
+Sp,"leaky (sigma, kappa_0, PF)",Random forest,1,,,,,0.5,1.0,,,,
+Sp,"leaky (sigma, kappa_0, PF)",Random forest,1,,,,,0.5,1.0,,,,
+Sp,"leaky (sigma, kappa_0, PF)",Random forest,1,,,,,0.5,1.0,,,,
+Sp,"leaky (sigma, kappa_0, PF)",Random forest,1,,,,,0.5,1.0,,,,
+Sp,"leaky (sigma, kappa_0, PF)",Random forest,1,,,,,0.5,1.0,,,,
+Sp,"leaky (sigma, kappa_0, PF)",Random forest,2,,,,,0.5,1.0,,,,
+Sp,"leaky (sigma, kappa_0, PF)",Random forest,2,,,,,0.5,1.0,,,,
+Sp,"leaky (sigma, kappa_0, PF)",Random forest,2,,,,,0.5,1.0,,,,
+Sp,"leaky (sigma, kappa_0, PF)",Random forest,2,,,,,0.5,1.0,,,,
+Sp,"leaky (sigma, kappa_0, PF)",Random forest,2,,,,,0.5,1.0,,,,
+Sn,composition + structure,XGBoost,0,,,,,,,2.0,0.04,1.0,1.0
+Sn,composition + structure,XGBoost,0,,,,,,,2.0,0.04,1.0,1.0
+Sn,composition + structure,XGBoost,0,,,,,,,6.0,0.04,3.0,3.0
+Sn,composition + structure,XGBoost,0,,,,,,,2.0,0.04,1.0,1.0
+Sn,composition + structure,XGBoost,0,,,,,,,3.0,0.04,5.0,5.0
+Sn,composition + structure,XGBoost,1,,,,,,,2.0,0.04,1.0,1.0
+Sn,composition + structure,XGBoost,1,,,,,,,4.0,0.04,3.0,3.0
+Sn,composition + structure,XGBoost,1,,,,,,,6.0,0.04,3.0,3.0
+Sn,composition + structure,XGBoost,1,,,,,,,2.0,0.04,1.0,1.0
+Sn,composition + structure,XGBoost,1,,,,,,,3.0,0.04,1.0,1.0
+Sn,composition + structure,XGBoost,2,,,,,,,4.0,0.04,3.0,3.0
+Sn,composition + structure,XGBoost,2,,,,,,,3.0,0.04,1.0,1.0
+Sn,composition + structure,XGBoost,2,,,,,,,2.0,0.04,1.0,1.0
+Sn,composition + structure,XGBoost,2,,,,,,,2.0,0.04,1.0,1.0
+Sn,composition + structure,XGBoost,2,,,,,,,2.0,0.04,1.0,1.0
+Sp,composition + structure,XGBoost,0,,,,,,,2.0,0.04,1.0,1.0
+Sp,composition + structure,XGBoost,0,,,,,,,5.0,0.04,5.0,5.0
+Sp,composition + structure,XGBoost,0,,,,,,,4.0,0.04,3.0,3.0
+Sp,composition + structure,XGBoost,0,,,,,,,3.0,0.04,5.0,5.0
+Sp,composition + structure,XGBoost,0,,,,,,,5.0,0.04,5.0,5.0
+Sp,composition + structure,XGBoost,1,,,,,,,6.0,0.04,3.0,3.0
+Sp,composition + structure,XGBoost,1,,,,,,,6.0,0.04,3.0,3.0
+Sp,composition + structure,XGBoost,1,,,,,,,3.0,0.04,5.0,5.0
+Sp,composition + structure,XGBoost,1,,,,,,,5.0,0.04,5.0,5.0
+Sp,composition + structure,XGBoost,1,,,,,,,4.0,0.04,3.0,3.0
+Sp,composition + structure,XGBoost,2,,,,,,,6.0,0.04,3.0,3.0
+Sp,composition + structure,XGBoost,2,,,,,,,6.0,0.04,3.0,3.0
+Sp,composition + structure,XGBoost,2,,,,,,,6.0,0.04,3.0,3.0
+Sp,composition + structure,XGBoost,2,,,,,,,3.0,0.04,5.0,5.0
+Sp,composition + structure,XGBoost,2,,,,,,,3.0,0.04,5.0,5.0
+Sn,composition + structure + gap,XGBoost,0,,,,,,,2.0,0.04,1.0,1.0
+Sn,composition + structure + gap,XGBoost,0,,,,,,,2.0,0.04,1.0,1.0
+Sn,composition + structure + gap,XGBoost,0,,,,,,,6.0,0.04,3.0,3.0
+Sn,composition + structure + gap,XGBoost,0,,,,,,,2.0,0.04,1.0,1.0
+Sn,composition + structure + gap,XGBoost,0,,,,,,,3.0,0.04,5.0,5.0
+Sn,composition + structure + gap,XGBoost,1,,,,,,,2.0,0.04,1.0,1.0
+Sn,composition + structure + gap,XGBoost,1,,,,,,,2.0,0.04,1.0,1.0
+Sn,composition + structure + gap,XGBoost,1,,,,,,,3.0,0.04,5.0,5.0
+Sn,composition + structure + gap,XGBoost,1,,,,,,,3.0,0.04,1.0,1.0
+Sn,composition + structure + gap,XGBoost,1,,,,,,,6.0,0.04,3.0,3.0
+Sn,composition + structure + gap,XGBoost,2,,,,,,,3.0,0.04,1.0,1.0
+Sn,composition + structure + gap,XGBoost,2,,,,,,,3.0,0.04,5.0,5.0
+Sn,composition + structure + gap,XGBoost,2,,,,,,,6.0,0.04,3.0,3.0
+Sn,composition + structure + gap,XGBoost,2,,,,,,,3.0,0.04,1.0,1.0
+Sn,composition + structure + gap,XGBoost,2,,,,,,,2.0,0.04,1.0,1.0
+Sp,composition + structure + gap,XGBoost,0,,,,,,,2.0,0.04,1.0,1.0
+Sp,composition + structure + gap,XGBoost,0,,,,,,,4.0,0.04,3.0,3.0
+Sp,composition + structure + gap,XGBoost,0,,,,,,,4.0,0.04,3.0,3.0
+Sp,composition + structure + gap,XGBoost,0,,,,,,,6.0,0.04,3.0,3.0
+Sp,composition + structure + gap,XGBoost,0,,,,,,,5.0,0.04,5.0,5.0
+Sp,composition + structure + gap,XGBoost,1,,,,,,,5.0,0.04,5.0,5.0
+Sp,composition + structure + gap,XGBoost,1,,,,,,,4.0,0.04,3.0,3.0
+Sp,composition + structure + gap,XGBoost,1,,,,,,,4.0,0.04,3.0,3.0
+Sp,composition + structure + gap,XGBoost,1,,,,,,,5.0,0.04,5.0,5.0
+Sp,composition + structure + gap,XGBoost,1,,,,,,,6.0,0.04,3.0,3.0
+Sp,composition + structure + gap,XGBoost,2,,,,,,,6.0,0.04,3.0,3.0
+Sp,composition + structure + gap,XGBoost,2,,,,,,,4.0,0.04,3.0,3.0
+Sp,composition + structure + gap,XGBoost,2,,,,,,,6.0,0.04,3.0,3.0
+Sp,composition + structure + gap,XGBoost,2,,,,,,,6.0,0.04,3.0,3.0
+Sp,composition + structure + gap,XGBoost,2,,,,,,,5.0,0.04,5.0,5.0

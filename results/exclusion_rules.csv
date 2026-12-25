@@ -1,0 +1,19 @@
+target,test,n,R2,SD
+Sn,none removed | formula,572,0.8162791220063885,
+Sn,none removed | leaky RF,572,0.686925956666764,0.024314224665943008
+Sn,none removed | leakage-free RF,572,0.2657963317522122,0.023832377508771124
+Sn,gap <= 0.25 eV removed | formula,553,0.8269426712273561,
+Sn,gap <= 0.25 eV removed | leaky RF,553,0.7233029531250411,0.0048289670688599195
+Sn,gap <= 0.25 eV removed | leakage-free RF,553,0.29779140546777166,0.010981375909209147
+Sn,14 unexpected signs removed | formula,558,0.8413568637654576,
+Sn,14 unexpected signs removed | leaky RF,558,0.7297053459136862,0.0044267495261630955
+Sn,14 unexpected signs removed | leakage-free RF,558,0.2795707780733327,0.012208521981142445
+Sp,none removed | formula,572,0.6998813101345712,
+Sp,none removed | leaky RF,572,0.6302570243141599,0.01171122267686503
+Sp,none removed | leakage-free RF,572,0.273659442673807,0.010619541678132805
+Sp,gap <= 0.25 eV removed | formula,553,0.7065996830586572,
+Sp,gap <= 0.25 eV removed | leaky RF,553,0.6653145643095683,0.00615765377836682
+Sp,gap <= 0.25 eV removed | leakage-free RF,553,0.1764723355300756,0.03083522798178351
+Sp,14 unexpected signs removed | formula,558,0.8649781232707097,
+Sp,14 unexpected signs removed | leaky RF,558,0.8099375381493222,0.008240137922052823
+Sp,14 unexpected signs removed | leakage-free RF,558,0.2662122932731311,0.024478836728964348
